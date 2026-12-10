@@ -206,7 +206,7 @@ const projects: Project[] = [
   {
     id: 4,
     title: "Vectroq",
-    liveLink: "https://vectroq.vercel.app",
+    liveLink: "https://www.vectroq.com",
     githubLink: "https://github.com/HafizSyedAhmedAli/Vectroq",
     desc: "Upload a house plan and get a priced Bill of Quantities with an interactive 3D view. Parses AutoCAD DXF drawings, calculates costs from approved rate sets, and exports PDF reports.",
     tags: ["Next.js", "PostgreSQL", "Prisma", "Three.js", "Monorepo"],
