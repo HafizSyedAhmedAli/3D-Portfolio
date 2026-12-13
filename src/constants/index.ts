@@ -1,6 +1,7 @@
 import type {
   Ability,
   Availability,
+  Certification,
   CounterItem,
   ExpCard,
   LogoIcon,
@@ -371,9 +372,21 @@ const techChips: string[] = [
   "TypeScript",
 ];
 
+const certifications: Certification[] = [
+  {
+    title: "Applied DevOps Engineering",
+    issuer: "IBM · Coursera",
+    type: "Professional Certificate",
+    img: "/badges/ibm-applied-devops-engineering.png",
+    verifyUrl:
+      "https://www.credly.com/badges/8ff05117-4fc2-4170-ac61-751f4c1e4b2b/public_url",
+  },
+];
+
 export {
   abilities,
   availability,
+  certifications,
   counterItems,
   expCards,
   logoIconsList,

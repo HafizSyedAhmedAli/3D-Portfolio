@@ -184,3 +184,11 @@ export type CityPageIndustry = {
   name: string;
   desc: string;
 };
+
+export type Certification = {
+  title: string;
+  issuer: string;
+  type: string;
+  img: string;
+  verifyUrl: string;
+};
