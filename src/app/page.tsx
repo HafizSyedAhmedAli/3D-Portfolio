@@ -1,3 +1,4 @@
+import CertificationsSection from "@/sections/CertificationsSection";
 import ContactSection from "@/sections/ContactSection";
 import ExperienceSection from "@/sections/ExperienceSection";
 import FeatureCardSection from "@/sections/FeatureCardSection";
@@ -18,6 +19,7 @@ export default function Home() {
       {/* <LogoSection /> */}
       <FeatureCardSection />
       <ExperienceSection />
+      <CertificationsSection />
       <TechStackSection />
       <TestimonialSection />
       <ContactSection />
